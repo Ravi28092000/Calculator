@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Heading -->
+  <h1 style="color:white; text-align:center; margin-bottom:20px; font-size:32px;">
+    Your Calculator
+  </h1>
+
+  <div class="calc" id="calc">
+    <div class="screen">
+      <div class="history" id="histLine">‎</div>
+      <div class="display" id="display">0</div>
+    </div>
+
+    <div class="keys">
+      <button class="danger" data-action="clear">AC</button>
+      <button class="op" data-action="sign">±</button>
+      <button class="op" data-action="percent">%</button>
+      <button class="op" data-op="/">÷</button>
+
+      <button data-digit="7">7</button>
+      <button data-digit="8">8</button>
+      <button data-digit="9">9</button>
+      <button class="op" data-op="*">×</button>
+
+      <button data-digit="4">4</button>
+      <button data-digit="5">5</button>
+      <button data-digit="6">6</button>
+      <button class="op" data-op="-">−</button>
+
+      <button data-digit="1">1</button>
+      <button data-digit="2">2</button>
+      <button data-digit="3">3</button>
+      <button class="op" data-op="+">+</button>
+
+      <button class="span-2" data-digit="0">0</button>
+      <button data-dot=".">.</button>
+      <button class="accent" data-action="equals">=</button>
+    </div>
+
+    <div class="footer">
+      <div class="mini-history" id="miniHistory"></div>
+      <div class="note">⌨️ Type numbers, + − × ÷, Enter, %, Backspace</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
